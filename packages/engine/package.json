@@ -20,7 +20,7 @@
     "@crew/core": "workspace:*",
     "@crew/sandbox": "workspace:*",
     "@crew/trace": "workspace:*",
-    "valibot": "1.5.0"
+    "valibot": "1.6.0"
   },
   "devDependencies": {
     "vitest": "5.1.2"
